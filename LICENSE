@@ -1,0 +1,46 @@
+Prune Binary Distribution License
+
+Copyright (c) 2026 Walder Pinheiro. All rights reserved.
+
+"Prune" means the compiled executable programs and the npm packages that
+contain them, distributed by Walder Pinheiro through this repository's GitHub
+Releases and through the npm package @wpinheiro/prune (the "Software").
+The source code of the Software is not part of this license and is not
+distributed.
+
+1. Grant. Permission is granted, free of charge, to any person or
+   organization to download, install, run, and use the Software for any
+   purpose, personal or commercial, including use inside commercial products,
+   internal tooling, build pipelines, and CI/CD systems.
+
+2. Redistribution. You may redistribute unmodified copies of the Software
+   (including bundling it in container images or CI caches), provided that you
+   keep this license and the copyright notice with every copy and do not
+   charge a fee for the Software itself.
+
+3. Restrictions. You may not (a) modify the Software, (b) decompile,
+   disassemble, or otherwise attempt to derive the source code of the
+   Software, except to the extent that applicable law expressly permits this
+   despite this restriction, (c) remove or alter copyright notices, or
+   (d) sell, sublicense, or rent the Software as a standalone product or
+   service.
+
+4. Ownership. The Software and its source code remain the exclusive property
+   of Walder Pinheiro. No rights are granted other than those expressly stated
+   in this license, and all other rights are reserved, including all rights in
+   the source code, the name "Prune," and the logo.
+
+5. Output. Reports, findings, patches, and other output the Software produces
+   for your own projects belong to you.
+
+6. Termination. This license ends automatically if you breach it. On
+   termination you must stop using the Software and delete your copies.
+
+7. No warranty. THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY
+   KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
+   MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, AND NONINFRINGEMENT. IN
+   NO EVENT SHALL THE AUTHOR BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER
+   LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT, OR OTHERWISE, ARISING
+   FROM, OUT OF, OR IN CONNECTION WITH THE SOFTWARE OR ITS USE.
+
+Contact: https://walderpinheiro.com.br
